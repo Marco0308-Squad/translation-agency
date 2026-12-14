@@ -1,6 +1,5 @@
-__pycache__/
-*.pyc
-.venv/
-agency.db
+target/
 *.log
 .DS_Store
+.idea/
+*.iml
