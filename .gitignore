@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+agency.db
+*.log
+.DS_Store
